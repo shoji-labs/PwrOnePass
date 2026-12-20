@@ -3,6 +3,8 @@
 Reads 1Password secret references through the `op` CLI and caches them, so a
 biometric unlock is paid **once per machine** instead of once per call.
 
+**Documentation:** [shoji-labs.github.io/docs/pwronepass](https://shoji-labs.github.io/docs/pwronepass/). `Get-Help <command> -Online` opens a command's page.
+
 Extracted from PwrImmich, which had grown its own copy of this. A module that
 needs a credential persists the `op://` **reference** in its config and calls
 `Get-OnePassSecret` - so no module stores a secret, and they share one cache
