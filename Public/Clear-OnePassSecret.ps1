@@ -23,8 +23,11 @@ function Clear-OnePassSecret {
 
     .EXAMPLE
     Clear-OnePassSecret -Verbose
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwronepass/clear-onepasssecret
     #>
-    [CmdletBinding(SupportsShouldProcess)]
+    [CmdletBinding(SupportsShouldProcess, HelpUri = 'https://shoji-labs.github.io/docs/pwronepass/clear-onepasssecret')]
     param(
         [Parameter(Position = 0, ValueFromPipeline)]
         [string]$Reference

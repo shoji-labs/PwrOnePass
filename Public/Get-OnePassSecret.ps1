@@ -61,8 +61,11 @@ function Get-OnePassSecret {
     # After rotating the secret
     Clear-OnePassSecret 'op://Private/immich-api/API_KEY'
     Get-OnePassSecret 'op://Private/immich-api/API_KEY'
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwronepass/get-onepasssecret
     #>
-    [CmdletBinding(DefaultParameterSetName = 'Reference')]
+    [CmdletBinding(DefaultParameterSetName = 'Reference', HelpUri = 'https://shoji-labs.github.io/docs/pwronepass/get-onepasssecret')]
     [OutputType([string])]
     param(
         [Parameter(Mandatory, Position = 0, ParameterSetName = 'Reference', ValueFromPipeline)]

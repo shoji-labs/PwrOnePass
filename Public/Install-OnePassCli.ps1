@@ -31,8 +31,11 @@ function Install-OnePassCli {
 
     .EXAMPLE
     Install-OnePassCli -WhatIf
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwronepass/install-onepasscli
     #>
-    [CmdletBinding(SupportsShouldProcess)]
+    [CmdletBinding(SupportsShouldProcess, HelpUri = 'https://shoji-labs.github.io/docs/pwronepass/install-onepasscli')]
     param(
         [switch]$Force
     )

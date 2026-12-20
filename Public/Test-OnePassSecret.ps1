@@ -20,8 +20,11 @@ function Test-OnePassSecret {
 
     .EXAMPLE
     if ((Test-OnePassSecret $ref).Available) { ... }
+
+    .LINK
+    https://shoji-labs.github.io/docs/pwronepass/test-onepasssecret
     #>
-    [CmdletBinding()]
+    [CmdletBinding(HelpUri = 'https://shoji-labs.github.io/docs/pwronepass/test-onepasssecret')]
     param(
         [Parameter(Mandatory, Position = 0, ValueFromPipeline)]
         [ValidateNotNullOrEmpty()]
